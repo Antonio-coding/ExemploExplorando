@@ -1,0 +1,14 @@
+C:\Users\thiag\Documents\GitHub\ExemploExplorando\bin\Debug\net9.0\ExemploExplorando.exe
+C:\Users\thiag\Documents\GitHub\ExemploExplorando\bin\Debug\net9.0\ExemploExplorando.deps.json
+C:\Users\thiag\Documents\GitHub\ExemploExplorando\bin\Debug\net9.0\ExemploExplorando.runtimeconfig.json
+C:\Users\thiag\Documents\GitHub\ExemploExplorando\bin\Debug\net9.0\ExemploExplorando.dll
+C:\Users\thiag\Documents\GitHub\ExemploExplorando\bin\Debug\net9.0\ExemploExplorando.pdb
+C:\Users\thiag\Documents\GitHub\ExemploExplorando\obj\Debug\net9.0\ExemploExplorando.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\thiag\Documents\GitHub\ExemploExplorando\obj\Debug\net9.0\ExemploExplorando.AssemblyInfoInputs.cache
+C:\Users\thiag\Documents\GitHub\ExemploExplorando\obj\Debug\net9.0\ExemploExplorando.AssemblyInfo.cs
+C:\Users\thiag\Documents\GitHub\ExemploExplorando\obj\Debug\net9.0\ExemploExplorando.csproj.CoreCompileInputs.cache
+C:\Users\thiag\Documents\GitHub\ExemploExplorando\obj\Debug\net9.0\ExemploExplorando.dll
+C:\Users\thiag\Documents\GitHub\ExemploExplorando\obj\Debug\net9.0\refint\ExemploExplorando.dll
+C:\Users\thiag\Documents\GitHub\ExemploExplorando\obj\Debug\net9.0\ExemploExplorando.pdb
+C:\Users\thiag\Documents\GitHub\ExemploExplorando\obj\Debug\net9.0\ExemploExplorando.genruntimeconfig.cache
+C:\Users\thiag\Documents\GitHub\ExemploExplorando\obj\Debug\net9.0\ref\ExemploExplorando.dll
